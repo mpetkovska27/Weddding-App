@@ -2,6 +2,8 @@
 
 A web-based platform built with **Angular** that helps couples plan and manage their wedding. Users can track tasks, manage guest lists, assign vendors, and monitor budgets through a clean and interactive interface.
 
+This version contains only the frontend and it's not integrated with the backend.
+
 **Live demo:** https://mpetkovska27.github.io/Weddding-App/
 
 ## Features
